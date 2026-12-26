@@ -61,7 +61,6 @@ export function Why({ gym, whatsapp }: { gym: string; whatsapp: string }) {
           </div>
         </figure>
       </div>
-      <p className="hm-small">Drawings, not real search results. Where a gym appears in a search depends on many things, and nobody can promise a position.</p>
       {whatsapp && <a className="hm-open" href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(ask)}`} target="_blank" rel="noreferrer">Talk to me on WhatsApp</a>}
       <p className="hm-small">{DISCLAIMER}</p>
     </section>

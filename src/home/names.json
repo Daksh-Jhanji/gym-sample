@@ -1,0 +1,256 @@
+{
+ "glass": {
+  "desktop": [
+   {
+    "text": "{gym}",
+    "x": 8.611,
+    "y": 2.159,
+    "w": 5.564,
+    "h": 1.528,
+    "size": 1.25,
+    "line": 1.2,
+    "weight": "600",
+    "spacing": -0.02,
+    "color": "rgb(255, 255, 255)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a bright, fully equipped gym with real coaches on the floor from 5:30 in the morning.",
+    "x": 6.944,
+    "y": 38.536,
+    "w": 43.75,
+    "h": 4.52,
+    "size": 1.458,
+    "line": 1.55,
+    "weight": "400",
+    "spacing": 0,
+    "color": "rgb(255, 255, 255)",
+    "center": false,
+    "lead": true
+   }
+  ],
+  "phone": [
+   {
+    "text": "{gym}",
+    "x": 7.692,
+    "y": 8.257,
+    "w": 18.261,
+    "h": 5.385,
+    "size": 4.103,
+    "line": 1.2,
+    "weight": "600",
+    "spacing": -0.02,
+    "color": "rgb(255, 255, 255)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a bright, fully equipped gym with real coaches on the floor from 5:30 in the morning.",
+    "x": 5.128,
+    "y": 104.896,
+    "w": 89.744,
+    "h": 21.454,
+    "size": 4.615,
+    "line": 1.55,
+    "weight": "400",
+    "spacing": 0,
+    "color": "rgb(255, 255, 255)",
+    "center": false,
+    "lead": true
+   }
+  ]
+ },
+ "classy": {
+  "desktop": [
+   {
+    "text": "{gym}",
+    "x": 45.142,
+    "y": 1.059,
+    "w": 9.715,
+    "h": 3.194,
+    "size": 2.083,
+    "line": 1.2,
+    "weight": "500",
+    "spacing": 0,
+    "color": "rgb(53, 9, 15)",
+    "center": true,
+    "lead": false
+   }
+  ],
+  "phone": [
+   {
+    "text": "{gym}",
+    "x": 5.641,
+    "y": 4.487,
+    "w": 23.914,
+    "h": 7.949,
+    "size": 5.128,
+    "line": 1.2,
+    "weight": "500",
+    "spacing": 0,
+    "color": "rgb(53, 9, 15)",
+    "center": false,
+    "lead": false
+   }
+  ]
+ },
+ "bold": {
+  "desktop": [
+   {
+    "text": "{gym}",
+    "x": 6.25,
+    "y": 0.868,
+    "w": 10.635,
+    "h": 2.917,
+    "size": 1.875,
+    "line": 1.2,
+    "weight": "400",
+    "spacing": 0,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a loud, friendly gym for people who never thought they were gym people. Come once for free.",
+    "x": 6.25,
+    "y": 40.773,
+    "w": 39.931,
+    "h": 7.188,
+    "size": 1.597,
+    "line": 1.5,
+    "weight": "500",
+    "spacing": 0,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": true
+   }
+  ],
+  "phone": [
+   {
+    "text": "{gym}",
+    "x": 4.615,
+    "y": 4.551,
+    "w": 21.815,
+    "h": 6.154,
+    "size": 3.846,
+    "line": 1.2,
+    "weight": "400",
+    "spacing": 0,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a loud, friendly gym for people who never thought they were gym people. Come once for free.",
+    "x": 4.615,
+    "y": 87.853,
+    "w": 90.769,
+    "h": 20.769,
+    "size": 4.615,
+    "line": 1.5,
+    "weight": "500",
+    "spacing": 0,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": true
+   }
+  ]
+ },
+ "minimal": {
+  "desktop": [
+   {
+    "text": "{gym}",
+    "x": 2.778,
+    "y": 1.461,
+    "w": 5.705,
+    "h": 1.458,
+    "size": 1.319,
+    "line": 1.2,
+    "weight": "600",
+    "spacing": -0.02,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a well-kept gym with good equipment, clear prices and coaches who pay attention.",
+    "x": 2.778,
+    "y": 51.964,
+    "w": 54.398,
+    "h": 5.119,
+    "size": 2,
+    "line": 1.28,
+    "weight": "400",
+    "spacing": -0.015,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": true
+   }
+  ],
+  "phone": [
+   {
+    "text": "{gym}",
+    "x": 5.128,
+    "y": 5.393,
+    "w": 21.066,
+    "h": 5.385,
+    "size": 4.872,
+    "line": 1.2,
+    "weight": "600",
+    "spacing": -0.02,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": false
+   },
+   {
+    "text": "{gym} is a well-kept gym with good equipment, clear prices and coaches who pay attention.",
+    "x": 5.128,
+    "y": 155.697,
+    "w": 89.744,
+    "h": 19.688,
+    "size": 5.128,
+    "line": 1.28,
+    "weight": "400",
+    "spacing": -0.015,
+    "color": "rgb(0, 0, 0)",
+    "center": false,
+    "lead": true
+   }
+  ]
+ },
+ "cinematic": {
+  "desktop": [
+   {
+    "text": "{gym}",
+    "x": 4.861,
+    "y": 1.712,
+    "w": 6.957,
+    "h": 1.528,
+    "size": 1.25,
+    "line": 1.2,
+    "weight": "450",
+    "spacing": -0.03,
+    "color": "#fff",
+    "center": false,
+    "lead": false
+   }
+  ],
+  "phone": [
+   {
+    "text": "{gym}",
+    "x": 5.641,
+    "y": 6.911,
+    "w": 19.98,
+    "h": 4.359,
+    "size": 3.59,
+    "line": 1.2,
+    "weight": "450",
+    "spacing": -0.03,
+    "color": "#fff",
+    "center": false,
+    "lead": false
+   }
+  ]
+ }
+}

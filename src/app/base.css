@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root { --bar: 44px; --view: calc(100svh - var(--bar)); }
+html { overflow-x: clip; -webkit-text-size-adjust: 100%; scroll-padding-top: var(--bar); }
+body { margin: 0; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+html.locked { overflow: hidden; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-stopped { overflow: clip; }
+button, select, summary, [role="button"] { cursor: pointer; }
+button, input, select { font: inherit; color: inherit; }
+input, select { font-size: max(16px, 1em); }
+h1, h2, h3 { text-wrap: balance; }
+[tabindex="-1"]:focus { outline: none; }
+img { user-select: none; }
+.skip { position: fixed; left: 12px; top: -80px; z-index: 300; background: #fff; color: #000; padding: 12px 18px; }
+.skip:focus { top: 12px; }
+
+.design-bar {
+  position: sticky; top: 0; z-index: 120; height: var(--bar); display: flex; align-items: center;
+  padding-inline: max(8px, calc((100vw - 1320px) / 2)); font: 500 13px/1 system-ui, sans-serif;
+  background: var(--bar-bg, #111); color: var(--bar-ink, #fff);
+}
+.design-bar a { height: 44px; display: inline-flex; align-items: center; padding: 0 12px; white-space: nowrap; }
+.design-bar a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.design-bar a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.design-bar-name { margin-right: auto; padding: 0 12px; border-left: 1px solid; line-height: 16px; }
+.design-bar-want { font-weight: 700; }
+@media (max-width: 480px) { .design-bar a, .design-bar-name { padding-inline: 8px; } .design-bar-want span { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.page-transition { position: fixed; inset: 0; z-index: 200; display: none; overflow: hidden; pointer-events: none; }
+.page-transition > * { position: absolute; inset: 0 auto auto 0; width: 100vw; height: calc(100vh - 44px); transform-origin: 0 0; }
+.page-transition img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
